@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Edit Quiz</title></head>
+<body>
+<h2>Edit Quiz</h2>
+<form th:action="@{/editquiz}" method="post">
+    ID: <input type="number" name="id" required><br>
+    New Question: <input type="text" name="questionText" required><br>
+    Option 1: <input type="text" name="options" required><br>
+    Option 2: <input type="text" name="options" required><br>
+    Option 3: <input type="text" name="options" required><br>
+    Option 4: <input type="text" name="options" required><br>
+    Correct Answer: <input type="text" name="correctAnswer" required><br>
+    <button type="submit">Save Changes</button>
+</form>
+</body>
+</html>

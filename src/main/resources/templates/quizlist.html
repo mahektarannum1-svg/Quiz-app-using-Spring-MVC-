@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Quiz List</title></head>
+<body>
+<h2>All Quizzes</h2>
+<a th:href="@{/addquiz}">Add New Quiz</a><br><br>
+
+<table border="1">
+    <tr><th>ID</th><th>Question</th><th>Actions</th></tr>
+    <tr th:each="q : ${questions}">
+        <td th:text="${q.id}"></td>
+        <td th:text="${q.questionText}"></td>
+        <td>
+            <a th:href="@{/editquiz}">Edit</a> |
+            <a th:href="@{'/deletequiz/' + ${q.id}}">Delete</a>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
